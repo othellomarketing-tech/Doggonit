@@ -1,0 +1,15 @@
+{
+  "type": "lamp",
+  "mass": 3.0,
+  "durability": 60.0,
+  "min_impact_force": 20.0,
+  "phase_thresholds": [0.6, 0.3, 0.0],
+  "debris": {
+    "count": 5,
+    "mass_range": [0.08, 0.25],
+    "size_range": [4, 10],
+    "colors": ["#E6E6D9", "#D9D9D9", "#F0F0E8", "#CCCCCC"],
+    "speed_range": [150, 400]
+  },
+  "dimensions": { "width": 16, "height": 60 }
+}

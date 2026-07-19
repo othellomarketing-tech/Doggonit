@@ -1,0 +1,83 @@
+{
+  "breeds": [
+    {
+      "id": "bulldog",
+      "name": "Bulldog",
+      "displayName": "Bulldog",
+      "description": "Heavy and powerful. High knockback, slow turning — like a bowling ball with legs.",
+      "physics": {
+        "mass": 25.0,
+        "acceleration": 400.0,
+        "maxSpeed": 350.0,
+        "turnRadius": 80.0,
+        "knockbackMultiplier": 2.5,
+        "friction": 0.3,
+        "linearDamp": 0.5,
+        "angularDamp": 2.0,
+        "bounce": 0.2,
+        "dodgeForce": 800.0,
+        "dodgeDuration": 0.15,
+        "dodgeCooldown": 1.5,
+        "stability": 0.85,
+        "leash_escape_bonus": 0.0,
+        "bulldoze_duration": 0.5,
+        "bulldoze_cooldown": 3.0,
+        "bulldoze_knockback_mult": 3.0
+      },
+      "abilities": {
+        "passive": "heavy_knockback",
+        "active": "bulldoze"
+      },
+      "visual": {
+        "spriteScale": 1.4,
+        "spriteSheet": "res://assets/sprites/bulldog_sheet.png",
+        "color": "#D2691E",
+        "trailColor": "#8B4513"
+      },
+      "meta": {
+        "tier": 1,
+        "unlockCondition": "default"
+      }
+    },
+    {
+      "id": "chihuahua",
+      "name": "Chihuahua",
+      "displayName": "Chihuahua",
+      "description": "Ultra-light and zippy. Insane acceleration, razor-sharp turning — good luck catching this one.",
+      "physics": {
+        "mass": 3.0,
+        "acceleration": 1200.0,
+        "maxSpeed": 500.0,
+        "turnRadius": 15.0,
+        "knockbackMultiplier": 0.3,
+        "friction": 0.1,
+        "linearDamp": 0.2,
+        "angularDamp": 0.5,
+        "bounce": 0.6,
+        "dodgeForce": 1200.0,
+        "dodgeDuration": 0.25,
+        "dodgeCooldown": 1.2,
+        "stability": 0.35,
+        "leash_escape_bonus": 0.3,
+        "zoomies_duration": 0.8,
+        "zoomies_cooldown": 2.0,
+        "zoomies_speed_mult": 1.5,
+        "zoomies_wobble_hz": 8.0
+      },
+      "abilities": {
+        "passive": "nimble",
+        "active": "zoomies"
+      },
+      "visual": {
+        "spriteScale": 0.7,
+        "spriteSheet": "res://assets/sprites/chihuahua_sheet.png",
+        "color": "#F5DEB3",
+        "trailColor": "#D2B48C"
+      },
+      "meta": {
+        "tier": 1,
+        "unlockCondition": "default"
+      }
+    }
+  ]
+}

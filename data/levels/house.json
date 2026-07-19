@@ -1,0 +1,33 @@
+{
+  "name": "House",
+  "rooms": [
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "bounds": { "x": 40, "y": 400, "w": 380, "h": 280 },
+      "surface": "slippery",
+      "wallColor": "#CCCCCC",
+      "breakableWalls": ["east"]
+    },
+    {
+      "id": "living_room",
+      "name": "Living Room",
+      "bounds": { "x": 500, "y": 40, "w": 740, "h": 400 },
+      "surface": "carpet",
+      "wallColor": "#CCCCCC",
+      "breakableWalls": ["west", "south"]
+    },
+    {
+      "id": "hallway",
+      "name": "Hallway",
+      "bounds": { "x": 420, "y": 400, "w": 80, "h": 280 },
+      "surface": "default",
+      "wallColor": "#AAAAAA",
+      "breakableWalls": []
+    }
+  ],
+  "spawnPoints": {
+    "dog": { "x": 600, "y": 500 },
+    "pursuer": { "x": 640, "y": 100 }
+  }
+}

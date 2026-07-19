@@ -1,0 +1,15 @@
+{
+  "type": "couch",
+  "mass": 25.0,
+  "durability": 220.0,
+  "min_impact_force": 55.0,
+  "phase_thresholds": [0.75, 0.5, 0.25, 0.0],
+  "debris": {
+    "count": 4,
+    "mass_range": [0.8, 2.5],
+    "size_range": [18, 30],
+    "colors": ["#5C2E0A", "#4A2508", "#3D1E06", "#6B3410"],
+    "speed_range": [120, 350]
+  },
+  "dimensions": { "width": 150, "height": 60 }
+}

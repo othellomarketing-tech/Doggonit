@@ -1,0 +1,15 @@
+{
+  "type": "table",
+  "mass": 14.0,
+  "durability": 150.0,
+  "min_impact_force": 45.0,
+  "phase_thresholds": [0.7, 0.4, 0.0],
+  "debris": {
+    "count": 3,
+    "mass_range": [0.8, 2.0],
+    "size_range": [15, 28],
+    "colors": ["#8B6914", "#7A5C10", "#6B4F0E"],
+    "speed_range": [100, 280]
+  },
+  "dimensions": { "width": 120, "height": 56 }
+}

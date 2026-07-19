@@ -1,0 +1,25 @@
+# Godot 4 specific
+.godot/
+.import/
+
+# Imported translations
+*.translation
+
+# Export presets (contains local paths / secrets)
+export_presets.cfg
+
+# Mono-specific
+.mono/
+
+# User-specific / local
+*.uid
+*.tmp
+
+# Build artifacts
+*.exe
+*.pck
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
